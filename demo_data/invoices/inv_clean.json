@@ -1,0 +1,26 @@
+{
+  "invoice_id": "ACME-1001",
+  "vendor_name": "Acme Logistics",
+  "invoice_date": "2026-01-10",
+  "items": [
+    {
+      "description": "Freight per KM",
+      "quantity": 100,
+      "unit_rate": 75,
+      "amount": 7500,
+      "hsn_code": "9965",
+      "gst_rate": 18
+    },
+    {
+      "description": "Loading Charge",
+      "quantity": 1,
+      "unit_rate": 1500,
+      "amount": 1500,
+      "hsn_code": "9965",
+      "gst_rate": 18
+    }
+  ],
+  "subtotal": 9000,
+  "gst_amount": 1620,
+  "total_amount": 10620
+}
