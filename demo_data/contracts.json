@@ -1,0 +1,18 @@
+{
+  "Acme Logistics": {
+    "allowed_gst_rates": [
+      18
+    ],
+    "hsn_to_gst": {
+      "9965": 18
+    },
+    "item_rate_card": {
+      "Freight per KM": 75.0,
+      "Loading Charge": 1500.0,
+      "Fuel Adjustment": 500.0
+    },
+    "allowed_surcharge_keywords": [
+      "fuel adjustment"
+    ]
+  }
+}

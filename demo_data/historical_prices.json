@@ -1,0 +1,18 @@
+{
+  "Acme Logistics": {
+    "Freight per KM": [
+      68,
+      70,
+      72,
+      71,
+      69
+    ],
+    "Loading Charge": [
+      1400,
+      1450,
+      1500,
+      1500,
+      1490
+    ]
+  }
+}

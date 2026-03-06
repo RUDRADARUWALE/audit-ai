@@ -1,0 +1,174 @@
+{
+  "summary": {
+    "total_billed": 39340.0,
+    "total_expected": 10120.0,
+    "total_overcharge": 46612.0,
+    "overcharge_by_type": {
+      "calculation_error": 1272.0,
+      "duplicate_invoice": 28720.0,
+      "gst_rate_mismatch": 1960.0,
+      "historical_price_anomaly": 6100.0,
+      "hsn_gst_mismatch": 1960.0,
+      "mystery_surcharge": 2000.0,
+      "rate_card_violation": 4600.0
+    },
+    "overcharge_by_vendor": {
+      "Acme Logistics": 46612.0
+    },
+    "invoice_count": 3
+  },
+  "invoices": [
+    {
+      "invoice_id": "ACME-1002",
+      "vendor_name": "Acme Logistics",
+      "invoice_date": "2026-01-11",
+      "total_amount": 14360.0,
+      "estimated_overcharge": 23056.0,
+      "expected_amount": 0.0,
+      "findings": [
+        {
+          "type": "calculation_error",
+          "severity": "high",
+          "message": "Invoice total mismatch: billed 14360.0, expected 13724.0",
+          "estimated_overcharge": 636.0,
+          "metadata": {
+            "expected_total": 13724.0
+          }
+        },
+        {
+          "type": "gst_rate_mismatch",
+          "severity": "high",
+          "message": "GST 28.0% not allowed for item 'Freight per KM'",
+          "estimated_overcharge": 980.0,
+          "metadata": {}
+        },
+        {
+          "type": "hsn_gst_mismatch",
+          "severity": "medium",
+          "message": "HSN 9965 expects GST 18.0%, found 28.0%",
+          "estimated_overcharge": 980.0,
+          "metadata": {}
+        },
+        {
+          "type": "rate_card_violation",
+          "severity": "high",
+          "message": "Item 'Freight per KM' unit rate 98.0 exceeds contract 75.0",
+          "estimated_overcharge": 2300.0,
+          "metadata": {
+            "contract_rate": 75.0
+          }
+        },
+        {
+          "type": "mystery_surcharge",
+          "severity": "medium",
+          "message": "Potential unexplained surcharge line: 'Misc Handling'",
+          "estimated_overcharge": 1000.0,
+          "metadata": {}
+        },
+        {
+          "type": "historical_price_anomaly",
+          "severity": "medium",
+          "message": "Unit rate spike for 'Freight per KM': 98.0 vs historical mean 70.00",
+          "estimated_overcharge": 2800.0,
+          "metadata": {
+            "z_score": 19.8,
+            "historical_mean": 70
+          }
+        },
+        {
+          "type": "duplicate_invoice",
+          "severity": "high",
+          "message": "Possible duplicate of invoice 'ACME-1002' for vendor 'Acme Logistics'",
+          "estimated_overcharge": 14360.0,
+          "metadata": {}
+        }
+      ]
+    },
+    {
+      "invoice_id": "ACME-1001",
+      "vendor_name": "Acme Logistics",
+      "invoice_date": "2026-01-10",
+      "total_amount": 10620.0,
+      "estimated_overcharge": 500.0,
+      "expected_amount": 10120.0,
+      "findings": [
+        {
+          "type": "historical_price_anomaly",
+          "severity": "medium",
+          "message": "Unit rate spike for 'Freight per KM': 75.0 vs historical mean 70.00",
+          "estimated_overcharge": 500.0,
+          "metadata": {
+            "z_score": 3.54,
+            "historical_mean": 70
+          }
+        }
+      ]
+    },
+    {
+      "invoice_id": "ACME-1002",
+      "vendor_name": "Acme Logistics",
+      "invoice_date": "2026-01-11",
+      "total_amount": 14360.0,
+      "estimated_overcharge": 23056.0,
+      "expected_amount": 0.0,
+      "findings": [
+        {
+          "type": "calculation_error",
+          "severity": "high",
+          "message": "Invoice total mismatch: billed 14360.0, expected 13724.0",
+          "estimated_overcharge": 636.0,
+          "metadata": {
+            "expected_total": 13724.0
+          }
+        },
+        {
+          "type": "gst_rate_mismatch",
+          "severity": "high",
+          "message": "GST 28.0% not allowed for item 'Freight per KM'",
+          "estimated_overcharge": 980.0,
+          "metadata": {}
+        },
+        {
+          "type": "hsn_gst_mismatch",
+          "severity": "medium",
+          "message": "HSN 9965 expects GST 18.0%, found 28.0%",
+          "estimated_overcharge": 980.0,
+          "metadata": {}
+        },
+        {
+          "type": "rate_card_violation",
+          "severity": "high",
+          "message": "Item 'Freight per KM' unit rate 98.0 exceeds contract 75.0",
+          "estimated_overcharge": 2300.0,
+          "metadata": {
+            "contract_rate": 75.0
+          }
+        },
+        {
+          "type": "mystery_surcharge",
+          "severity": "medium",
+          "message": "Potential unexplained surcharge line: 'Misc Handling'",
+          "estimated_overcharge": 1000.0,
+          "metadata": {}
+        },
+        {
+          "type": "historical_price_anomaly",
+          "severity": "medium",
+          "message": "Unit rate spike for 'Freight per KM': 98.0 vs historical mean 70.00",
+          "estimated_overcharge": 2800.0,
+          "metadata": {
+            "z_score": 19.8,
+            "historical_mean": 70
+          }
+        },
+        {
+          "type": "duplicate_invoice",
+          "severity": "high",
+          "message": "Possible duplicate of invoice 'ACME-1002' for vendor 'Acme Logistics'",
+          "estimated_overcharge": 14360.0,
+          "metadata": {}
+        }
+      ]
+    }
+  ]
+}
